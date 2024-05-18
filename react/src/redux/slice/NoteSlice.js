@@ -75,7 +75,7 @@ export const noteSlice = createSlice({
   initialState,
   reducers: {
     addNote: (state, action) => {
-      state.push(action.payload);
+      return [...state, action.payload];
     },
 
     deleteNote: (state, action) => {
